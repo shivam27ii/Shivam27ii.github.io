@@ -5,26 +5,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shivam Shukla - Portfolio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#0f172a;color:white;text-align:center;padding:20px}
-img{width:150px;height:150px;border-radius:50%;border:4px solid #38bdf8;object-fit:cover;margin-top:20px}
-h1{font-size:32px;margin-top:15px}
-h1 span{color:#38bdf8}
-p{color:#cbd5e1;margin:10px 0}
-.btn{display:inline-block;background:#38bdf8;color:#0f172a;padding:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold;margin:10px 5px}
-.card{background:#1e293b;padding:20px;border-radius:15px;margin:15px auto;max-width:500px;text-align:left}
-.card h3{color:#38bdf8;margin-bottom:8px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0b1e3a;color:#fff;min-height:100vh}
+.top{padding:28px 18px 10px;text-align:center}
+.profile{width:150px;height:150px;border-radius:50%;border:5px solid #2f7bff;object-fit:cover;margin:0 auto;display:block;background:#fff}
+h1{font-size:32px;margin-top:14px;letter-spacing:1px}
+h1 span{color:#3b82ff}
+.sub{color:#b8c6dd;margin-top:6px;font-size:15px}
+.loc{color:#b8c6dd;margin-top:4px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 10px}
+.btn{padding:11px 18px;border-radius:25px;text-decoration:none;color:#fff;font-weight:600;font-size:14px;display:inline-block}
+.blue{background:#2f7bff}.green{background:#22c55e}.red{background:#ef4444}.dark{background:#1e293b;border:1px solid #334155}.black{background:#111827;border:1px solid #334155}.orange{background:#f97316}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px}
+.tab{background:#132a4d;padding:10px 16px;border-radius:20px;font-size:13px;cursor:pointer;border:1px solid #1e3a5f}
+.tab.active{background:#2f7bff}
+.card{background:#10294d;margin:16px;border-radius:18px;padding:20px;border:1px solid #1e3a5f}
+.card h2{font-size:22px;margin-bottom:12px}
+.card p{color:#cbd5e1;line-height:1.6;font-size:15px}
+.skill{display:inline-block;background:#1e3a5f;padding:8px 14px;border-radius:20px;margin:5px 5px 5px 0;font-size:13px}
+.proj{background:#0b1e3a;border:1px solid #1e3a5f;border-radius:14px;padding:16px;margin-top:12px}
+.proj b{font-size:17px}.proj p{margin:8px 0}.proj a{color:#60a5fa;text-decoration:none;font-weight:600}
+.contact-row{margin:10px 0;color:#cbd5e1}
 </style>
 </head>
 <body>
-<img src="profile.jpg" alt="Shivam Shukla">
-<h1>Hi, I'm <span>Shivam Shukla</span></h1>
-<p>B.Tech CSE Student | Web Developer | Lucknow, India</p>
-<a class="btn" href="https://github.com/shivam27ii">GitHub</a>
-<a class="btn" href="https://www.linkedin.com/">LinkedIn</a>
-<div class="card"><h3>About Me</h3><p>I am a B.Tech Computer Science student passionate about Web Development and building real projects.</p></div>
-<div class="card"><h3>Skills</h3><p>HTML • CSS • JavaScript • Python • Git & GitHub</p></div>
-<div class="card"><h3>Projects</h3><p>1. Personal Portfolio Website<br>2. Calculator App<br>3. To-Do List App</p></div>
-<div class="card"><h3>Contact</h3><p>Email: shivam@example.com<br>Lucknow, Uttar Pradesh</p></div>
+<div class="top">
+<img class="profile" src="https://via.placeholder.com/300" alt="Shivam Shukla">
+<h1>SHIVAM <span>SHUKLA</span></h1>
+<p class="sub">Software Developer | B.Tech CSE - 3rd Semester | Lucknow</p>
+<p class="loc">📍 Lucknow, Uttar Pradesh</p>
+<div class="btns">
+<a class="btn blue" href="tel:9453272482">📞 Call Now</a>
+<a class="btn green" href="https://wa.me/919453272482">💬 WhatsApp</a>
+<a class="btn red" href="mailto:shivamshukla2708@gmail.com">✉️ Email</a>
+<a class="btn dark" href="#">in LinkedIn</a>
+<a class="btn black" href="#">GitHub</a>
+<a class="btn orange" href="#">⬇ Download CV</a>
+</div>
+</div>
+<div class="tabs">
+<div class="tab active">About</div><div class="tab">Skills</div><div class="tab">Projects</div><div class="tab">Education</div><div class="tab">Contact</div>
+</div>
+<div class="card">
+<h2>About Me</h2>
+<p>Hi, I'm <b>Shivam Shukla</b>, a B.Tech Computer Science student from Lucknow. I'm passionate about web development and building real projects. I love learning new technologies and turning ideas into working websites.</p>
+<br>
+<p><b>Age:</b> 19 &nbsp; | &nbsp; <b>College:</b> B.Tech CSE &nbsp; | &nbsp; <b>City:</b> Lucknow</p>
+</div>
+<div class="card">
+<h2>My Skills</h2>
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">C</span><span class="skill">GitHub</span><span class="skill">Web Design</span>
+</div>
+<div class="card">
+<h2>My Projects</h2>
+<div class="proj"><b>1. Personal Portfolio Website</b><p>A modern responsive portfolio website with dark theme, contact buttons and project showcase.</p><a href="#">View Project →</a></div>
+<div class="proj"><b>2. Calculator App</b><p>A simple and clean calculator made with HTML, CSS and JavaScript.</p><a href="#">View Project →</a></div>
+<div class="proj"><b>3. To-Do List App</b><p>Task manager app to add, delete and manage daily tasks.</p><a href="#">View Project →</a></div>
+</div>
+<div class="card">
+<h2>Education</h2>
+<p><b>B.Tech - Computer Science</b><br>3rd Semester | Lucknow<br>2024 - 2028</p>
+</div>
+<div class="card">
+<h2>Contact Me</h2>
+<p class="contact-row">📞 Phone: 9453272482</p>
+<p class="contact-row">✉️ Email: shivamshukla2708@gmail.com</p>
+<p class="contact-row">📍 Lucknow, Uttar Pradesh, India</p>
+<a class="btn green" href="https://wa.me/919453272482">Chat on WhatsApp</a>
+</div>
 </body>
 </html>
